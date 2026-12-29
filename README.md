@@ -3,6 +3,3 @@ A hand-powered cycle enabling independent riding for users with limited lower-bo
 
 HANDCYCLE CAD
 https://drive.google.com/drive/folders/1lHPYmVkrgnotEO9hHsROwfHH1FCuEFrN?usp=drive_link
-
-HANDCYCLE REPORT
-https://docs.google.com/document/d/1X95ISea23P6zy99gwqc3UkVY3XC9bb96ebWvCg_fDMw/edit?usp=sharing
